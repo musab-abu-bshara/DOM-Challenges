@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <title>Challenge 11</title>
+  <style>
+    body {
+      font-family: Arial;
+      padding: 20px;
+    }
+
+    .box {
+      width: 100px;
+      height: 100px;
+      background: lightgray;
+    }
+
+    .active {
+      background: yellow;
+    }
+
+    .done {
+      text-decoration: line-through;
+    }
+
+    .open {
+      display: block;
+    }
+
+    .drop-content {
+      display: none;
+    }
+
+    .show {
+      display: block !important;
+    }
+
+    .dark {
+      background: #111;
+      color: #fff;
+    }
+  </style>
+</head>
+
+<body>
+
+  <h1>Challenge 11</h1>
+
+  <div id="sandbox">
+    <button class="color-btn">Color Me</button>
+  </div>
+
+  <script src="dom_solutions.js"></script>
+  <script>
+    ch11_buttonBackground();
+  </script>
+
+</body>
+
+</html>
